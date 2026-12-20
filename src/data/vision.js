@@ -10,7 +10,7 @@ const Vision = [
         "name": "Silver",
         "images": [
           {
-            "url": "https://vr-expert-rental.fr/wp-content/uploads/sites/4/2024/02/Apple-Vision-Pro.png",
+            "url": "https://www.skillsive.com/images/tools/device-renders/vision-pro-m2.webp",
             "label": "Front"
           },
           {

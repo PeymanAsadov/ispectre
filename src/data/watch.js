@@ -1,4 +1,3 @@
-
 const Watches = [
   {
     "id": 23,
@@ -10,7 +9,7 @@ const Watches = [
         "name": "Natural Green",
         "images": [
           {
-            "url": "https://spb-katalog.ru/image/cache/catalog/Add-Den/Watch-ultra-2-2024/Natural-titanium/Alpine-Loop/Dark-green/0-400x400.png",
+            "url": "https://phonechase.co/cdn/shop/files/Pre-owned_Apple_Watch_Ultra_2_49mm_GPS_Cellular_Natural_Titanium_-_Like_New.png?v=1792295017&width=3840",
             "label": "Front"
           },
           {
