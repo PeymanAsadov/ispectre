@@ -1,5 +1,6 @@
   import { Link, useLocation } from "react-router-dom";
   import { Search } from "lucide-react";
+  import { useTranslation } from "react-i18next";
 
   const quickLinks = [
     { label: "Mac", to: "/macbook-air" },
@@ -14,6 +15,7 @@
   ];
 
   function Notfound() {
+    const { t } = useTranslation();
     const location = useLocation();
     const query = location.state?.query;
 
@@ -33,21 +35,17 @@
           </div>
 
           <p className="text-xs font-semibold tracking-widest text-gray-400 dark:text-gray-500 uppercase mb-3">
-            Xəta · 404
+            {t("searchNotFound.badge")}
           </p>
 
           <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-2 leading-snug">
-            Axtardığınız məhsul tapılmadı
+            {t("searchNotFound.title")}
           </h1>
 
           <p className="text-sm text-gray-500 dark:text-gray-400 mb-8 max-w-xs">
-            {query ? (
-              <>
-                <span className="text-gray-700 dark:text-gray-300 font-medium">"{query}"</span> üzrə heç bir nəticə tapılmadı. Yazılışı yoxlayın və ya aşağıdakı kateqoriyalardan birinə baxın.
-              </>
-            ) : (
-              "Bu səhifə mövcud deyil və ya silinib. Aşağıdakı kateqoriyalardan birinə baxa bilərsiniz."
-            )}
+            {query
+              ? t("searchNotFound.description", { query })
+              : "Bu səhifə mövcud deyil və ya silinib. Aşağıdakı kateqoriyalardan birinə baxa bilərsiniz."}
           </p>
 
           <div className="flex items-center gap-3 mb-10">
@@ -55,7 +53,7 @@
               to="/"
               className="bg-gray-900 text-white dark:bg-white dark:text-gray-900 text-sm font-semibold px-6 py-2.5 rounded-full hover:bg-gray-700 dark:hover:bg-gray-200 transition-all"
             >
-              Ana səhifəyə qayıt
+              {t("searchNotFound.backHome")}
             </Link>
             
           </div>

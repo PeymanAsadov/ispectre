@@ -30,6 +30,7 @@ function Navlists() {
           <li className="group relative cursor-pointer py-2">
             <span className="hover:text-black dark:hover:text-white transition-colors">{t("nav.mac")}</span>
             <ul className={dropdownClasses}>
+
               <li className="px-3 py-2 text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition-colors"><Link to="/macbook" className="block">{t("nav.mac")}</Link></li>
                 
               <li className="px-3 py-2 text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition-colors"><Link to="/macbook-neo" className="block">MacBook Neo</Link></li>

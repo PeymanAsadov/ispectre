@@ -343,7 +343,10 @@ function Account() {
                           </p>
                         </div>
                         <span className="text-xs font-medium bg-yellow-50 dark:bg-yellow-500/10 text-yellow-700 dark:text-yellow-400 px-3 py-1 rounded-full">
-                          {order.status}
+                          {t(
+                            `orders.status.${order.status === "Gözləmədə" ? "pending" : order.status}`,
+                            { defaultValue: order.status }
+                          )}
                         </span>
                       </div>
 

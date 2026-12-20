@@ -29,7 +29,7 @@ export function createOrderFromCart(userEmail, shippingInfo = {}) {
     items: cart,
     total,
     createdAt: new Date().toISOString(),
-    status: "Gözləmədə",
+    status: "pending",
     shipping: {
       name: shippingInfo.name || "",
       surname: shippingInfo.surname || "",

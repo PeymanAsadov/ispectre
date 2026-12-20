@@ -190,6 +190,15 @@
       "already_used": "Bu e-poçt və ya telefon artıq istifadə olunur"
     }
   },
+  "orders": {
+    "status": {
+      "pending": "Gözləmədə",
+      "processing": "Hazırlanır",
+      "shipped": "Göndərilib",
+      "delivered": "Çatdırılıb",
+      "cancelled": "Ləğv edilib"
+    }
+  },
   "home": {
     "hero": [
       {
@@ -517,6 +526,12 @@
       "working_hours": "B.e – Cümə: 09:00 – 19:00"
     }
     
+  },
+  "searchNotFound": {
+    "badge": "XƏTA · 404",
+    "title": "Axtardığınız məhsul tapılmadı",
+    "description": "\"{{query}}\" üzrə heç bir nəticə tapılmadı. Yazılışı yoxlayın və ya aşağıdakı kateqoriyalardan birinə baxın.",
+    "backHome": "Ana səhifəyə qayıt"
   }
   
 }

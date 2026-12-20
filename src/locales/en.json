@@ -190,6 +190,15 @@
       "already_used": "This email or phone is already in use"
     }
   },
+  "orders": {
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  },
   "home": {
     "hero": [
       {
@@ -516,5 +525,11 @@
       "hours_label": "Working Hours",
       "working_hours": "Mon – Fri: 09:00 – 19:00"
     }
+  },
+  "searchNotFound": {
+    "badge": "ERROR · 404",
+    "title": "Product not found",
+    "description": "No results found for \"{{query}}\". Check the spelling or browse one of the categories below.",
+    "backHome": "Back to home"
   }
 }
